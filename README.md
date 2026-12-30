@@ -1,6 +1,6 @@
-# WonderDuck-UNOQ Documentation
+# WonderDuckUNOQ Documentation
 
-This repository contains the WonderDuck-UNOQ VitePress documentation site. The
+This repository contains the WonderDuckUNOQ VitePress documentation site. The
 documentation source files are Markdown files under `docs/docs/`.
 
 ## Local development
@@ -19,7 +19,7 @@ npm run docs:build
 npm run docs:stage-main
 ```
 
-The staged production files are generated in `projects/WonderDuck-UNOQ/en/latest/`.
+The staged production files are generated in `projects/WonderDuckUNOQ/en/latest/`.
 
 ## GitHub Pages deployment
 
@@ -30,11 +30,11 @@ The build artifacts under `projects/` are committed to the repository. Open
 The GitHub Pages direct URL is:
 
 ```text
-https://hiwonder-docs.github.io/WonderDuck-UNOQ-vite/projects/WonderDuck-UNOQ/en/latest/
+https://hiwonder-docs.github.io/WonderDuckUNOQ-vite/projects/WonderDuckUNOQ/en/latest/
 ```
 
 The public-facing URL (via the baota Nginx reverse proxy) is:
 
 ```text
-https://wiki.hiwonder.com/projects/WonderDuck-UNOQ/en/latest/
+https://wiki.hiwonder.com/projects/WonderDuckUNOQ/en/latest/
 ```
